@@ -1,0 +1,6 @@
+streamlit
+pydeck
+pandas
+sqlalchemy
+pymysql
+cryptography
