@@ -2,6 +2,10 @@
 
 A MySQL database and dashboard for finding patterns in city complaint data from 2025.
 
+## Project files
+- `sql/` - run in order: 01 load raw CSV, 02 build linked tables, 03 indexes (optional)
+- `app/` - Streamlit map app (see `app/README_APP.md` to run it)
+
 ## Data (frozen copy)
 
 - Source: NYC Open Data, 311 Service Requests, filtered to Created Date from Jan 01, 2025 to Dec 31, 2025
